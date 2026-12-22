@@ -38,6 +38,9 @@ tr.grp td{font-weight:600;border-bottom:1px solid var(--grid)}
 .spark{display:inline-flex;align-items:flex-end;gap:2px;height:22px}
 .spark i{display:block;width:7px;background:var(--blue);opacity:.42;border-radius:1px}
 .spark i.last{opacity:1}
+.meter{display:inline-block;width:110px;height:9px;background:var(--grid);border-radius:2px;vertical-align:middle}
+.meter i{display:block;height:9px;background:var(--blue);border-radius:2px}
+code{font-size:12px;background:var(--page);padding:1px 4px;border-radius:3px}
 .pane{display:grid;gap:18px}
 .pane[hidden]{display:none}
 [hidden]{display:none}
@@ -164,7 +167,7 @@ a{color:var(--blue)}
 <p class="note">Studio xếp cả sáu video này vào nhóm &quot;mở đầu tốt hơn mức thường&quot;. Đáng chú ý: Truyện Cổ Tích giữ 76% và Hoa giữ 74% — ngang ngửa video 26.608 view — nhưng tổng view chỉ 535 và 164. Nghĩa là nội dung không có vấn đề, vấn đề là <b>không được đẩy ra đủ nhiều</b>. Đây là bằng chứng rõ nhất cho thấy chênh lệch giữa các video của kênh do thuật toán quyết định chứ không do chất lượng mở đầu.</p>
 </div>
 
-<div class="card">
+<div class="card"><h2>Tiến độ bật kiếm tiền</h2><div class="wrap"><table><thead><tr><th>Kênh</th><th class="r">Sub</th><th>/ 1.000</th><th class="r">%</th><th class="r">Giờ xem</th><th>/ 4.000</th><th class="r">%</th><th class="r">Còn thiếu nhất</th></tr></thead><tbody><tr><td>Đố Vui 60s</td><td class="r n">130</td><td><span class="meter"><i style="width:14px"></i></span></td><td class="r n">13,0%</td><td class="r n">2.096,8*</td><td><span class="meter"><i style="width:58px"></i></span></td><td class="r n">52,4%</td><td class="r n">13,0%</td></tr><tr><td>GuessIt Trivia</td><td class="r n">87</td><td><span class="meter"><i style="width:10px"></i></span></td><td class="r n">8,7%</td><td class="r n">624,5*</td><td><span class="meter"><i style="width:17px"></i></span></td><td class="r n">15,6%</td><td class="r n">8,7%</td></tr></tbody></table></div><p class="note">Mốc YouTube Partner Program: 1.000 người đăng ký <b>và</b> 4.000 giờ xem video dài công khai trong 12 tháng. Vì cần cả hai, cột <b>Còn thiếu nhất</b> lấy tỷ lệ thấp hơn — đó mới là thứ chặn việc bật kiếm tiền. Số có dấu <b>*</b> là ước tính: lấy tổng view công khai nhân với số phút xem mỗi view mà Studio báo trong tuần. Nó giả định mọi video trước đây cũng giữ chân như tuần này, nên chỉ dùng để biết còn cách mốc bao xa, không dùng để báo cáo chính xác. Điền <code>watch_hours_total</code> từ Studio để thay bằng số thật.</p></div><div class="card">
 <h2>Bốn điều số Studio cho biết mà số công khai không nói được</h2>
 <ul class="pts">
 <li><span class="ar down">▼</span><div><b>Cả hai kênh đều có 0% người xem thường xuyên.</b> Đố Vui: 97% người xem mới, 2% thỉnh thoảng, 0% thường xuyên. GuessIt: 94% / 5% / 0%. Nghĩa là 130 và 87 người đăng ký gần như không kéo view cho video mới — mỗi video phải tự chinh phục thuật toán từ đầu. Đây là lý do thật của việc bảy video mới Đố Vui chỉ gom 1.035 view trong khi hai video cũ vẫn chạy, chứ không phải chủ đề dở.</div></li>
